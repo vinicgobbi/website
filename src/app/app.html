@@ -26,9 +26,7 @@
   </div>
 </footer>
 <vg-cookie-banner purpose="ver quais seções do site são mais acessadas" />
-<!-- Datas comemorativas, carregadas à parte quando o navegador fica ocioso (só aparecem nas datas). -->
-@defer (on idle) {
-  <vg-seasonal />
-}
+<!-- Datas comemorativas: só aparecem nas datas, e a decoração do dia é baixada à parte. -->
+<vg-seasonal />
 <app-terminal #terminal />
 <vg-vlibras />
