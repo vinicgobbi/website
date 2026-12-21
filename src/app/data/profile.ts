@@ -16,7 +16,7 @@ export const PROFILE: Profile = {
 
 export const ABOUT: string[] = [
   'Sou apaixonado por tecnologia, especialmente pelo ecossistema Linux e pela cultura Open-Source. Meu objetivo é criar soluções que funcionem de verdade, com interfaces intuitivas e código limpo e organizado.',
-  'Atualmente atuo como desenvolvedor na FAESA, criando sistemas acadêmicos e administrativos com Laravel, React e SQL Server. Também tenho experiência sólida com Angular, o que me dá versatilidade para transitar entre diferentes stacks.',
+  'Atuei como desenvolvedor na FAESA, criando sistemas acadêmicos e administrativos com Laravel, React e SQL Server. Também tenho experiência sólida com Angular, o que me dá versatilidade para transitar entre diferentes stacks.',
   'Antes da área de desenvolvimento, trabalhei com Planejamento e Controle de Manutenção, onde fui promovido duas vezes — experiência que me ensinou a priorizar demandas, organizar processos e me adaptar rápido.',
 ];
 

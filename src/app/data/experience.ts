@@ -6,6 +6,7 @@ export const EXPERIENCE: Experience[] = [
     site: 'https://www.faesa.br',
     cargo: 'Desenvolvedor Full-Stack (Estagiário)',
     inicio: '2025-07',
+    fim: '2026-12',
     atividades: [
       'Desenvolvimento Full-Stack de sistemas acadêmicos e administrativos com Laravel (PHP), React e JavaScript',
       'Modelagem de dados, gerenciamento de banco SQL Server e criação de Stored Procedures para automação de rotinas e notificações',
